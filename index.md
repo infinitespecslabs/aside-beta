@@ -5,7 +5,8 @@ layout: default
 # Aside beta: tester guide
 
 <div class="download">
-  <small>No build has been published yet.</small>
+  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.1</a>
+  <small>Android 12 or newer · <a href="changelog/">what's new</a></small>
 </div>
 
 Thanks for trying Aside. It turns the conversation around you into live text on your phone, using the microphone in your glasses. It's an early beta, so things will break: that's what we want to find out.
