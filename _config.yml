@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) config for the public beta site. Source: aside-xr/tools/beta-site;
+# published to infinitespecslabs/aside-beta by tools/release.sh. Don't edit in aside-beta.
+title: Aside beta
+description: Live captions from your glasses' microphone, on your Android phone.
+markdown: kramdown
+exclude: [README.md]

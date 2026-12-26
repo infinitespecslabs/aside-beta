@@ -1,0 +1,21 @@
+:root { --ink: #1d1b20; --muted: #49454f; --primary: #4f378b; --primary-soft: #eaddff; --surface: #fef7ff; --line: #e7e0ec; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6e0e9; --muted: #cac4d0; --primary: #d0bcff; --primary-soft: #381e72; --surface: #141218; --line: #322f37; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; justify-content: space-between; padding-top: 20px; padding-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 20px; }
+.brand img { border-radius: 30%; }
+.brand span { color: var(--primary); font-weight: 500; font-size: 14px; border: 1px solid var(--primary); border-radius: 999px; padding: 0 8px; }
+nav a { margin-left: 16px; color: var(--muted); text-decoration: none; font-size: 15px; }
+nav a:hover { color: var(--primary); }
+h1 { font-size: 30px; line-height: 1.25; margin: 24px 0 8px; }
+h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+a { color: var(--primary); }
+code { background: var(--primary-soft); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+.download { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: var(--primary-soft); border-radius: 20px; padding: 18px 20px; margin: 20px 0 8px; }
+.download a.button { background: var(--primary); color: var(--surface); text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 999px; }
+.download small { color: var(--muted); }
+footer { color: var(--muted); font-size: 14px; padding-top: 32px; padding-bottom: 40px; }

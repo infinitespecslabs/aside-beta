@@ -1,0 +1,58 @@
+---
+layout: default
+---
+
+# Aside beta: tester guide
+
+<div class="download">
+  <small>No build has been published yet.</small>
+</div>
+
+Thanks for trying Aside. It turns the conversation around you into live text on your phone, using the microphone in your glasses. It's an early beta, so things will break: that's what we want to find out.
+
+## What you need
+- Android phone with **Android 12 or newer**; **Android 16** for the app to notice when you take your glasses off. Phones with an unlocked bootloader aren't supported (Google's speech recognition refuses to run there).
+- Your glasses (tested with the Warby Parker Reid), already paired with the phone and working for calls.
+- Wi-Fi or mobile data **the first time** you start a session: the phone may download Google's on-device speech model. After that everything works offline.
+
+## Install
+1. On your phone, tap **Download** at the top of this page. Your browser saves `aside.apk`; open it from the download notification (or the Files app).
+2. If Android asks, allow your browser (or Files) to **install unknown apps**, then go back and open the file again.
+3. Google Play Protect may warn that the app is from an unknown developer. Tap **More details → Install anyway**. (It's unknown because it isn't on the Play Store yet.)
+4. Open **Aside** from your app list.
+
+Updates: come back to this page; **Download** always gets the newest build. Install it the same way, over the top: your saved transcripts stay. [What's new](changelog/) says what changed.
+
+## Your first session
+1. Put the glasses on.
+2. Tap **Start session**. Allow the **microphone** and **notifications** when asked.
+3. On *Start transcribing?*, choose **Glasses**, tick **Everyone here knows and agrees**, and tap **Start**.
+4. **Say it out loud** before you start, every time, for example: *"I've got live captions running on my glasses; is that OK?"* Only record people who agree.
+5. Talk normally. Lines appear on the phone a moment after each sentence. You can lock the phone and put it in your pocket: transcription carries on.
+6. Tap **End session** when you're done. The transcript is saved under **History**.
+
+## Good to know
+- **Nothing leaves your phone.** Audio is never saved; only the text is kept, on this phone. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
+- Take the glasses off and the session **pauses**; put them back on and it **resumes** (Android 16). If Bluetooth drops, you'll see **Reconnecting** until the glasses are back.
+- Greyed, underlined lines are ones the recogniser wasn't sure of.
+- Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
+- In a noisy room (music, games, clatter) lines can arrive a few seconds late. Tell us when it happens.
+- If you scroll back to read, the transcript stops following; tap **Jump to latest** to catch up.
+
+## What we'd love to try
+Over a week or so, about **five real conversations** (a meal, a call on speaker, a walk with a friend, a noisy place), and at least once:
+- take the glasses off for half a minute in the middle, then put them back on;
+- leave the phone locked in your pocket for the whole conversation.
+
+## What to send back
+A few lines after each conversation is perfect:
+1. Where it was and roughly how long.
+2. How much of the conversation ended up in the transcript (all, most, about half, little).
+3. Anything wrong: missing lines, long delays, the app stopping, a pause that didn't resume.
+4. How it felt to use socially: did saying the consent line work? Did anyone mind?
+5. Your phone model and Android version (Settings → About phone).
+
+Please **don't send transcripts** of other people's conversations. Describe the problem instead ("it missed everything my friend said after the waiter came").
+
+## Removing the app
+Long-press Aside → **Uninstall**. This deletes all its transcripts.
