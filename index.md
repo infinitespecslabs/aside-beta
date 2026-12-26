@@ -33,7 +33,7 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 6. Tap **End session** when you're done. The transcript is saved under **History**.
 
 ## Good to know
-- **Nothing leaves your phone.** Audio is never saved; only the text is kept, on this phone. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
+- **Your conversations stay on your phone.** Audio is never saved; only the text is kept, on this phone. *From the next build (0.1.0-beta.2):* if the app crashes, it sends a crash report to Google (Firebase Crashlytics) so we can fix it: what went wrong in the code and your phone model, never anything that was said. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
 - Take the glasses off and the session **pauses**; put them back on and it **resumes** (Android 16). If Bluetooth drops, you'll see **Reconnecting** until the glasses are back.
 - Greyed, underlined lines are ones the recogniser wasn't sure of.
 - Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
@@ -46,12 +46,13 @@ Over a week or so, about **five real conversations** (a meal, a call on speaker,
 - leave the phone locked in your pocket for the whole conversation.
 
 ## What to send back
+*From the next build (0.1.0-beta.2):* tap **Feedback** at the top of the app, write a few lines, and tap **Send…** to send it by Messages, email or any app you like. Leave **Attach diagnostics** ticked: it adds timings and counts from your recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said, and it shows us what went wrong much faster. Until then, send your notes by message or email.
+
 A few lines after each conversation is perfect:
 1. Where it was and roughly how long.
 2. How much of the conversation ended up in the transcript (all, most, about half, little).
 3. Anything wrong: missing lines, long delays, the app stopping, a pause that didn't resume.
 4. How it felt to use socially: did saying the consent line work? Did anyone mind?
-5. Your phone model and Android version (Settings → About phone).
 
 Please **don't send transcripts** of other people's conversations. Describe the problem instead ("it missed everything my friend said after the waiter came").
 
