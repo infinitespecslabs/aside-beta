@@ -6,6 +6,13 @@ permalink: /changelog/
 
 # What's new
 
+## 0.1.0-beta.2
+
+- **Feedback** button at the top of the app: write a few lines and send them by Messages, email or any app. Leave **Attach diagnostics** ticked to include timings and counts from recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said.
+- **Crash reports**: if the app crashes, it sends a report to Google (Firebase Crashlytics) so we can fix it: where the code failed and your phone model, never anything that was said. Your conversations still stay on your phone.
+- **Privacy policy**: https://infinitespecslabs.github.io/aside-beta/privacy/.
+- Install it over the previous build as before; your transcripts stay. This build is also the first on Google Play's testing track.
+
 ## 0.1.0-beta.1
 
 First tester build (end of M1): live transcription from your glasses' microphone, on your phone.

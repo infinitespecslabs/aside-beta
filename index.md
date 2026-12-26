@@ -5,7 +5,7 @@ layout: default
 # Aside beta: tester guide
 
 <div class="download">
-  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.1</a>
+  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.2</a>
   <small>Android 12 or newer · <a href="changelog/">what's new</a></small>
 </div>
 
@@ -33,7 +33,7 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 6. Tap **End session** when you're done. The transcript is saved under **History**.
 
 ## Good to know
-- **Your conversations stay on your phone.** Audio is never saved; only the text is kept, on this phone. *From the next build (0.1.0-beta.2):* if the app crashes, it sends a crash report to Google (Firebase Crashlytics) so we can fix it: what went wrong in the code and your phone model, never anything that was said. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
+- **Your conversations stay on your phone.** Audio is never saved; only the text is kept, on this phone. If the app crashes, it sends a crash report to Google (Firebase Crashlytics) so we can fix it: what went wrong in the code and your phone model, never anything that was said. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
 - Take the glasses off and the session **pauses**; put them back on and it **resumes** (Android 16). If Bluetooth drops, you'll see **Reconnecting** until the glasses are back.
 - Greyed, underlined lines are ones the recogniser wasn't sure of.
 - Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
@@ -46,7 +46,7 @@ Over a week or so, about **five real conversations** (a meal, a call on speaker,
 - leave the phone locked in your pocket for the whole conversation.
 
 ## What to send back
-*From the next build (0.1.0-beta.2):* tap **Feedback** at the top of the app, write a few lines, and tap **Send…** to send it by Messages, email or any app you like. Leave **Attach diagnostics** ticked: it adds timings and counts from your recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said, and it shows us what went wrong much faster. Until then, send your notes by message or email.
+Tap **Feedback** at the top of the app, write a few lines, and tap **Send…** to send it by Messages, email or any app you like. Leave **Attach diagnostics** ticked: it adds timings and counts from your recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said, and it shows us what went wrong much faster.
 
 A few lines after each conversation is perfect:
 1. Where it was and roughly how long.
