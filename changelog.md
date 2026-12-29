@@ -6,6 +6,15 @@ permalink: /changelog/
 
 # What's new
 
+## 0.1.0-beta.4
+
+- **Ask about a conversation**: open a session in History and use the new **Ask** tab, for example "What did we decide?" or "When is the trip?". The phone answers from the transcript in a few seconds and shows the times it's based on: tap one to see the line. If the transcript doesn't answer the question, it says so instead of guessing. Questions are forgotten when you close the app.
+- **Search History**: type in the box at the top of History to find any word in your transcripts or summary titles. Open a result to go straight to that line.
+- **Next steps to your calendar or task app**: tap **Add…** under a next step in a summary.
+- **Write a new summary** at the bottom of a summary, if the first one missed something.
+- **Gemini Nano download**: on phones that support Gemini Nano but don't have it yet, Aside now starts the download itself and writes the summary when it's done. Keep Aside open on Wi-Fi.
+- Install it over the previous build as before; your transcripts and summaries stay.
+
 ## 0.1.0-beta.3
 
 - **Summaries**: open a session in History and the phone writes a summary of it: a title, an overview, highlights and the main points by topic. It takes about half a minute for a half-hour conversation. Keep Aside open while it works.

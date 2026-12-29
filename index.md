@@ -5,7 +5,7 @@ layout: default
 # Aside beta: tester guide
 
 <div class="download">
-  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.3</a>
+  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.4</a>
   <small>Android 12 or newer · <a href="changelog/">what's new</a></small>
 </div>
 
@@ -32,6 +32,7 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 5. Talk normally. Lines appear on the phone a moment after each sentence. You can lock the phone and put it in your pocket: transcription carries on.
 6. Tap **End session** when you're done. The transcript is saved under **History**.
 7. Open it in History: with Aside open, the phone writes a **Summary** in about half a minute. Tap a point to see where it was said in the **Transcript**.
+8. Use the **Ask** tab to ask about the conversation ("What did we decide?"). Answers show the times they're based on; tap one to check the line.
 
 ## Good to know
 - **Your conversations stay on your phone.** Audio is never saved; only the text is kept, on this phone. If the app crashes, it sends a crash report to Google (Firebase Crashlytics) so we can fix it: what went wrong in the code and your phone model, never anything that was said. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
@@ -40,9 +41,12 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 - Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
 - In a noisy room (music, games, clatter) lines can arrive a few seconds late. Tell us when it happens.
 - If you scroll back to read, the transcript stops following; tap **Jump to latest** to catch up.
-- **Summaries** are written on your phone by Google's Gemini Nano, only while Aside is open. They can miss things or get them wrong: check before relying on one, and tell us when one is off. The first time, your phone may need to download Gemini Nano: keep Aside open on Wi-Fi until the summary appears.
+- **Search** at the top of History finds words in all your transcripts. **Add…** under a next step sends it to your calendar or a task app; nothing leaves the phone unless you choose an app.
+- **Summaries and answers** are written on your phone by Google's Gemini Nano, only while Aside is open. They can miss things or get them wrong: check before relying on one, and tell us when one is off. The first time, your phone may need to download Gemini Nano: keep Aside open on Wi-Fi until the summary appears.
 
 ## If summaries say "Summaries need Gemini Nano"
+The same applies to the **Ask** tab.
+
 Gemini Nano is part of Android on recent phones (for example Pixel 9 and later, Galaxy S25 and later, recent foldables, and recent OnePlus, Xiaomi, OPPO, vivo and Honor flagships). It isn't an app you can install. Google keeps the full list on its [ML Kit page](https://developers.google.com/ml-kit/genai), under "Custom generation and agent device support". If your phone is on that list:
 1. In the Play Store, search for **Android AICore** and **Private Compute Services**, and update both if offered.
 2. Install any **Google Play system update** (Settings → Security & privacy → System & updates).
@@ -54,7 +58,8 @@ If your phone isn't on the list, summaries won't work on it yet; transcription i
 Over a week or so, about **five real conversations** (a meal, a call on speaker, a walk with a friend, a noisy place), and at least once:
 - take the glasses off for half a minute in the middle, then put them back on;
 - leave the phone locked in your pocket for the whole conversation;
-- read a summary right after a conversation and tell us what it got right and what it missed.
+- read a summary right after a conversation and tell us what it got right and what it missed;
+- ask a few questions about a conversation, including one it can't answer, and tell us how the answers did.
 
 ## What to send back
 Tap **Feedback** at the top of the app, write a few lines, and tap **Send…** to send it by Messages, email or any app you like. Leave **Attach diagnostics** ticked: it adds timings and counts from your recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said, and it shows us what went wrong much faster.

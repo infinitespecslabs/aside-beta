@@ -13,6 +13,8 @@ permalink: /privacy/
 ## What Aside does with your conversations
 - **Audio** from your glasses' or phone's microphone is turned into text on your phone, using Google's on-device speech recognition (ML Kit). Audio is held in memory only while it's being transcribed. It's never saved, and never sent to us or to anyone else.
 - **Summaries** of your sessions are written on your phone by Google's on-device model (Gemini Nano), from the saved transcript. They're stored and deleted with the transcript, and never sent to us or to anyone else.
+- **Questions you ask about a session** are answered on your phone by Gemini Nano, from the transcript. They're kept only while the app is open, and never sent to us or to anyone else.
+- **Next steps** go to your calendar or another app only when you tap **Add…** and choose where.
 - **Transcripts** are saved only on your phone, in the app's private storage. They aren't backed up or uploaded. Delete one from History, delete them all with **Delete all**, or uninstall the app to remove everything.
 - **Sharing** a transcript happens only when you tap **Share as text**, and goes wherever you choose.
 
