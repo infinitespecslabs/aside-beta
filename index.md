@@ -40,7 +40,15 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 - Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
 - In a noisy room (music, games, clatter) lines can arrive a few seconds late. Tell us when it happens.
 - If you scroll back to read, the transcript stops following; tap **Jump to latest** to catch up.
-- **Summaries** are written on your phone by Google's Gemini Nano, only while Aside is open. They can miss things or get them wrong: check before relying on one, and tell us when one is off. Some phones don't have Gemini Nano yet; the app says so, and transcripts work as before.
+- **Summaries** are written on your phone by Google's Gemini Nano, only while Aside is open. They can miss things or get them wrong: check before relying on one, and tell us when one is off. The first time, your phone may need to download Gemini Nano: keep Aside open on Wi-Fi until the summary appears.
+
+## If summaries say "Summaries need Gemini Nano"
+Gemini Nano is part of Android on recent phones (for example Pixel 9 and later, Galaxy S25 and later, recent foldables, and recent OnePlus, Xiaomi, OPPO, vivo and Honor flagships). It isn't an app you can install. Google keeps the full list on its [ML Kit page](https://developers.google.com/ml-kit/genai), under "Custom generation and agent device support". If your phone is on that list:
+1. In the Play Store, search for **Android AICore** and **Private Compute Services**, and update both if offered.
+2. Install any **Google Play system update** (Settings → Security & privacy → System & updates).
+3. Restart the phone, leave it on Wi-Fi for a while, then open the session in History again.
+
+If your phone isn't on the list, summaries won't work on it yet; transcription is unaffected. Either way, tell us your phone model.
 
 ## What we'd love to try
 Over a week or so, about **five real conversations** (a meal, a call on speaker, a walk with a friend, a noisy place), and at least once:
