@@ -5,7 +5,7 @@ layout: default
 # Aside beta: tester guide
 
 <div class="download">
-  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.2</a>
+  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.3</a>
   <small>Android 12 or newer · <a href="changelog/">what's new</a></small>
 </div>
 
@@ -31,6 +31,7 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 4. **Say it out loud** before you start, every time, for example: *"I've got live captions running on my glasses; is that OK?"* Only record people who agree.
 5. Talk normally. Lines appear on the phone a moment after each sentence. You can lock the phone and put it in your pocket: transcription carries on.
 6. Tap **End session** when you're done. The transcript is saved under **History**.
+7. Open it in History: with Aside open, the phone writes a **Summary** in about half a minute. Tap a point to see where it was said in the **Transcript**.
 
 ## Good to know
 - **Your conversations stay on your phone.** Audio is never saved; only the text is kept, on this phone. If the app crashes, it sends a crash report to Google (Firebase Crashlytics) so we can fix it: what went wrong in the code and your phone model, never anything that was said. Delete a transcript in History (open it → Delete), or everything with **Delete all**.
@@ -39,11 +40,13 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 - Everyone is labelled "Speaker" for now: telling voices apart comes later. English only.
 - In a noisy room (music, games, clatter) lines can arrive a few seconds late. Tell us when it happens.
 - If you scroll back to read, the transcript stops following; tap **Jump to latest** to catch up.
+- **Summaries** are written on your phone by Google's Gemini Nano, only while Aside is open. They can miss things or get them wrong: check before relying on one, and tell us when one is off. Some phones don't have Gemini Nano yet; the app says so, and transcripts work as before.
 
 ## What we'd love to try
 Over a week or so, about **five real conversations** (a meal, a call on speaker, a walk with a friend, a noisy place), and at least once:
 - take the glasses off for half a minute in the middle, then put them back on;
-- leave the phone locked in your pocket for the whole conversation.
+- leave the phone locked in your pocket for the whole conversation;
+- read a summary right after a conversation and tell us what it got right and what it missed.
 
 ## What to send back
 Tap **Feedback** at the top of the app, write a few lines, and tap **Send…** to send it by Messages, email or any app you like. Leave **Attach diagnostics** ticked: it adds timings and counts from your recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said, and it shows us what went wrong much faster.

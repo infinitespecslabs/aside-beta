@@ -6,6 +6,14 @@ permalink: /changelog/
 
 # What's new
 
+## 0.1.0-beta.3
+
+- **Summaries**: open a session in History and the phone writes a summary of it: a title, an overview, highlights and the main points by topic. It takes about half a minute for a half-hour conversation. Keep Aside open while it works.
+- Tap a point in the summary to jump to where it was said in the **Transcript** tab. Transcript lines now show their time.
+- The summary's title replaces the date in History, and **Share as text** includes the summary.
+- Summaries are written on your phone by Google's Gemini Nano; nothing is uploaded. They can be wrong, so check before relying on one. On phones without Gemini Nano, the app says so and the transcript works as before.
+- Install it over the previous build as before; your transcripts stay, and older sessions get a summary when you open them.
+
 ## 0.1.0-beta.2
 
 - **Feedback** button at the top of the app: write a few lines and send them by Messages, email or any app. Leave **Attach diagnostics** ticked to include timings and counts from recent sessions (when lines arrived, glasses on and off, Bluetooth drops), never what was said.
