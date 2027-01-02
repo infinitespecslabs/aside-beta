@@ -6,6 +6,15 @@ permalink: /changelog/
 
 # What's new
 
+## 0.1.0-beta.5
+
+- **Summaries and answers on any phone**: if your phone doesn't have Gemini Nano, the Summary and Ask tabs now offer **Use the cloud…**. You can then have them written by Google's Gemini in the cloud. It's off unless you turn it on: **⋮ → Settings → Summaries and answers**.
+- With the cloud on, the session's transcript (including what others said) and your question are sent to Google to write the summary or answer. Google doesn't train on them and deletes them after 55 days; we never see them. The summary says "Written by Gemini in the cloud". It needs an internet connection and works on the Google Play version of Aside.
+- You can also choose **Always in the cloud**: summaries take a few seconds instead of half a minute.
+- **Settings** and **Send feedback** are now in the **⋮** menu at the top right.
+- The privacy policy is updated for the cloud option.
+- Install it over the previous build as before; your transcripts and summaries stay.
+
 ## 0.1.0-beta.4
 
 - **Ask about a conversation**: open a session in History and use the new **Ask** tab, for example "What did we decide?" or "When is the trip?". The phone answers from the transcript in a few seconds and shows the times it's based on: tap one to see the line. If the transcript doesn't answer the question, it says so instead of guessing. Questions are forgotten when you close the app.
