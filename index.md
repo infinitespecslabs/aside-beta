@@ -5,26 +5,26 @@ layout: default
 # Aside beta: tester guide
 
 <div class="download">
-  <a class="button" href="https://github.com/infinitespecslabs/aside-beta/releases/latest/download/aside.apk">Download Aside 0.1.0-beta.5</a>
-  <small>Android 12 or newer · <a href="changelog/">what's new</a></small>
+  <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLScppUhbC2kcfcaOF5TzXuXSAy_R7o2uvHAB4HWQekvIwAGTAw/viewform">Join the beta</a>
+  <small>Android 12 or newer, through Google Play · now 0.1.0-beta.5 · <a href="changelog/">what's new</a></small>
 </div>
 
 Thanks for trying Aside. It turns the conversation around you into live text on your phone, using the microphone in your glasses, or your phone's own microphone if you don't have glasses. It's an early beta, so things will break: that's what we want to find out.
 
 ## What you need
-- Android phone with **Android 12 or newer**; **Android 16** for the app to notice when you take your glasses off. Phones with an unlocked bootloader aren't supported (Google's speech recognition refuses to run there).
+- Android phone with **Android 12 or newer** and the **Google Play Store**, signed in with the Google account you joined with; **Android 16** for the app to notice when you take your glasses off. Phones with an unlocked bootloader aren't supported (Google's speech recognition refuses to run there).
 - Optional: glasses (tested with the Warby Parker Reid), already paired with the phone and working for calls. Without glasses, choose **Phone** when you start a session and put the phone on the table between you.
 - Wi-Fi or mobile data **the first time** you start a session: the phone may download Google's on-device speech model. After that everything works offline.
 
-## Install
-If you were invited to test through Google Play, open the invitation link on your phone and install Aside from the Play Store; Play updates it for you. Otherwise:
-
-1. On your phone, tap **Download** at the top of this page. Your browser saves `aside.apk`; open it from the download notification (or the Files app).
-2. If Android asks, allow your browser (or Files) to **install unknown apps**, then go back and open the file again.
-3. Google Play Protect may warn that the app is from an unknown developer. Tap **More details → Install anyway**. (It's unknown because it isn't on the Play Store yet.)
+## Join and install
+1. Tap **Join the beta** at the top of this page and fill in the short form with the **Google account you use on your phone's Play Store**.
+2. We add you to the test, usually within a day, and email you the **test link**.
+3. Open the link on your phone (signed in with that account), tap **Become a tester**, then **Download it on Google Play** and install Aside.
 4. Open **Aside** from your app list.
 
-Updates: come back to this page; **Download** always gets the newest build. Install it the same way, over the top: your saved transcripts stay. [What's new](changelog/) says what changed.
+Updates come through the Play Store like any app; your transcripts stay. [What's new](changelog/) says what changed.
+
+If you installed Aside earlier from a download on this site: install the Play version over it (choose **Update**, not Uninstall) and your transcripts stay. Downloads from this site have stopped.
 
 ## Your first session
 1. Put the glasses on (or skip this and use the phone's microphone).
@@ -49,7 +49,7 @@ Updates: come back to this page; **Download** always gets the newest build. Inst
 ## If your phone doesn't offer Gemini Nano
 The Summary tab says "This phone doesn't offer Gemini Nano", and the **Ask** tab says the same.
 
-**Use Gemini in the cloud.** Tap **Use the cloud…** (or open **⋮ → Settings**) and choose **In the cloud when this phone can't**. Aside asks first, because the session's transcript, including what others said, is then sent to Google's Gemini to write the summary or answer. Google doesn't train on it and deletes it after 55 days; we never see it. The summary says "Written by Gemini in the cloud". It needs an internet connection and works on the Play Store version of Aside (the version from this site may not be allowed to use it). You can switch back to **On this phone only** any time.
+**Use Gemini in the cloud.** Tap **Use the cloud…** (or open **⋮ → Settings**) and choose **In the cloud when this phone can't**. Aside asks first, because the session's transcript, including what others said, is then sent to Google's Gemini to write the summary or answer. Google doesn't train on it and deletes it after 55 days; we never see it. The summary says "Written by Gemini in the cloud". It needs an internet connection and works only on the Play Store version of Aside. You can switch back to **On this phone only** any time.
 
 **Or check whether your phone can get Gemini Nano.** It's part of Android on recent phones (for example Pixel 9 and later, Galaxy S25 and later, recent foldables, and recent OnePlus, Xiaomi, OPPO, vivo and Honor flagships). It isn't an app you can install. Google keeps the full list on its [ML Kit page](https://developers.google.com/ml-kit/genai), under "Custom generation and agent device support". If your phone is on that list:
 1. In the Play Store, search for **Android AICore** and **Private Compute Services**, and update both if offered.

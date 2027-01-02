@@ -27,6 +27,9 @@ permalink: /privacy/
 
 We don't use advertising, analytics or tracking. We don't ask you to create an account. We don't sell or share data with anyone. Google processes crash reports and, if you turn it on, Gemini in the cloud, only as our service provider.
 
+## Joining the beta
+To join the test you fill in a Google Form with your Google account's email address, your phone model and whether you use glasses. We use it only to add you to the Google Play test, to contact you about the beta, and to know which phones Aside is tested on. The answers are kept in our Google account (Google Forms and Sheets) until the beta ends or you ask us to remove you, and they're never shared or used for anything else. To leave the test, use **Leave the program** on the test link in Google Play and email us to delete your form answers.
+
 ## Permissions
 - **Microphone:** to transcribe while a session is running, from your phone or your glasses (over Bluetooth). A notification shows whenever it's in use, and the glasses' privacy light comes on.
 - **Notifications:** for that notification, and to keep transcribing with the phone locked.

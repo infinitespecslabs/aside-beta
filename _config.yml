@@ -4,3 +4,5 @@ title: Aside beta
 description: Live captions from your glasses' microphone, on your Android phone.
 markdown: kramdown
 exclude: [README.md]
+# The Google Form testers use to join the Play closed test (tools/release.sh puts it on the landing page).
+join_url: "https://docs.google.com/forms/d/e/1FAIpQLScppUhbC2kcfcaOF5TzXuXSAy_R7o2uvHAB4HWQekvIwAGTAw/viewform"
